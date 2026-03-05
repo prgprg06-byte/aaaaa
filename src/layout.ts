@@ -1,0 +1,277 @@
+// Shared layout and components for all landing pages
+
+export const BRAND = {
+  name: '다쏜다',
+  tagline: '창업의 모든 것',
+  primary: '#1E3A5F',     // Navy
+  accent: '#F97316',       // Orange
+  accentHover: '#EA580C',
+  light: '#F0F7FF',
+  dark: '#0F172A',
+  gray: '#64748B',
+  success: '#10B981',
+  white: '#FFFFFF',
+  phone: '1588-0000',
+  kakao: 'dasonda_startup',
+}
+
+export const LP_DATA = [
+  { slug: 'lp01', num: '01', title: '다쏜다 창업, 왜 이렇게 빠르게 성장했을까?', stage: 'tofu' },
+  { slug: 'lp02', num: '02', title: '왜 다쏜다인가? 다른 곳과 뭐가 다를까요', stage: 'tofu' },
+  { slug: 'lp03', num: '03', title: '이걸 모르고 창업하면 5년을 버티기 어렵습니다', stage: 'tofu' },
+  { slug: 'lp04', num: '04', title: '매장 없이, 부업으로도 됩니다! 무점포 창업의 비밀', stage: 'tofu' },
+  { slug: 'lp05', num: '05', title: '휴대폰만 파는 줄 알았는데... 수익 구조의 비밀', stage: 'tofu' },
+  { slug: 'lp06', num: '06', title: '이미 사업 중이신가요? 겸업으로 추가 수익', stage: 'tofu' },
+  { slug: 'lp07', num: '07', title: '혼자 하는 게 아닙니다. 본사가 함께합니다', stage: 'mofu' },
+  { slug: 'lp08', num: '08', title: "'문의전화가 쏟아져요' 본사 마케팅 지원의 힘", stage: 'mofu' },
+  { slug: 'lp09', num: '09', title: '첫 달에 4,700만원? 실제 점주님의 생생한 후기', stage: 'mofu' },
+  { slug: 'lp10', num: '10', title: '직장 다니면서 월 350만원? 부업 점주님 후기', stage: 'mofu' },
+  { slug: 'lp11', num: '11', title: '이미 통신매장 운영 중이신가요? 다쏜다로 바꾸면 달라지는 것들', stage: 'mofu' },
+  { slug: 'lp12', num: '12', title: '매장 없이 집에서 월 980만원? 온라인 비대면 창업', stage: 'mofu' },
+  { slug: 'lp13', num: '13', title: '한 고객에게 여러 상품 판매하기', stage: 'mofu' },
+  { slug: 'lp14', num: '14', title: '온라인/오프라인으로 창업상담 신청 가능합니다', stage: 'bofu' },
+  { slug: 'lp15', num: '15', title: '승낙서? 보증보험? 본사가 다 도와드려요', stage: 'bofu' },
+  { slug: 'lp16', num: '16', title: '7일이면 오픈합니다', stage: 'bofu' },
+  { slug: 'lp17', num: '17', title: '199만원이면 해볼 만하다 - 빠른 결정의 힘', stage: 'bofu' },
+  { slug: 'lp18', num: '18', title: '앱 하나로 다 되더라고요 - 다쏜다 본사 시스템', stage: 'post' },
+  { slug: 'lp19', num: '19', title: '빠르게 성장 중! 120호점 돌파', stage: 'post' },
+  { slug: 'lp20', num: '20', title: '다쏜다 창업의 모든 것', stage: 'post' },
+]
+
+const stageLabel = (stage: string) => {
+  const map: Record<string, string> = {
+    tofu: '알아보기', mofu: '더 알아보기', bofu: '시작하기', post: '함께하기'
+  }
+  return map[stage] || ''
+}
+
+const stageColor = (stage: string) => {
+  const map: Record<string, string> = {
+    tofu: '#3B82F6', mofu: '#F59E0B', bofu: '#EF4444', post: '#10B981'
+  }
+  return map[stage] || '#64748B'
+}
+
+export function baseHead(title: string) {
+  return `
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>${title} | 다쏜다 창업</title>
+    <meta name="description" content="${title} - 다쏜다 창업 퍼널형 홈페이지">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              navy: { 50:'#F0F7FF', 100:'#E0EFFF', 200:'#B8D4FE', 500:'#1E3A5F', 600:'#17304F', 700:'#0F2440', 800:'#0A1929', 900:'#0F172A' },
+              brand: { orange:'#F97316', 'orange-hover':'#EA580C' }
+            },
+            fontFamily: { sans: ['Noto Sans KR','sans-serif'] }
+          }
+        }
+      }
+    </script>
+    <style>
+      * { font-family: 'Noto Sans KR', sans-serif; }
+      .animate-fade-in { animation: fadeIn 0.6s ease-out; }
+      .animate-slide-up { animation: slideUp 0.6s ease-out; }
+      .animate-slide-left { animation: slideLeft 0.5s ease-out; }
+      @keyframes fadeIn { from{opacity:0} to{opacity:1} }
+      @keyframes slideUp { from{opacity:0;transform:translateY(30px)} to{opacity:1;transform:translateY(0)} }
+      @keyframes slideLeft { from{opacity:0;transform:translateX(30px)} to{opacity:1;transform:translateX(0)} }
+      .gradient-navy { background: linear-gradient(135deg, #0F172A 0%, #1E3A5F 100%); }
+      .gradient-orange { background: linear-gradient(135deg, #F97316 0%, #EA580C 100%); }
+      .glass { background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2); }
+      .card-hover { transition: all 0.3s ease; }
+      .card-hover:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(30,58,95,0.15); }
+      .cta-pulse { animation: pulse 2s infinite; }
+      @keyframes pulse { 0%,100%{box-shadow:0 0 0 0 rgba(249,115,22,0.4)} 50%{box-shadow:0 0 0 12px rgba(249,115,22,0)} }
+      .floating { animation: floating 3s ease-in-out infinite; }
+      @keyframes floating { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
+      .nav-blur { background: rgba(15,23,42,0.92); backdrop-filter: blur(20px); }
+      .progress-bar { transition: width 1s ease-in-out; }
+      ::-webkit-scrollbar { width:6px } ::-webkit-scrollbar-track { background:#f1f5f9 } ::-webkit-scrollbar-thumb { background:#94a3b8; border-radius:3px }
+    </style>
+  `
+}
+
+export function navbar(currentSlug?: string) {
+  return `
+  <nav class="nav-blur fixed top-0 left-0 right-0 z-50 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="flex items-center justify-between h-16">
+        <a href="/" class="flex items-center gap-2">
+          <div class="w-9 h-9 gradient-orange rounded-lg flex items-center justify-center">
+            <i class="fas fa-bolt text-white text-sm"></i>
+          </div>
+          <span class="text-white font-bold text-lg tracking-tight">다쏜다</span>
+          <span class="text-gray-400 text-sm hidden sm:inline">창업</span>
+        </a>
+        <div class="hidden md:flex items-center gap-6">
+          <a href="/lp01" class="text-gray-300 hover:text-white text-sm transition">소개</a>
+          <a href="/lp09" class="text-gray-300 hover:text-white text-sm transition">후기</a>
+          <a href="/lp03" class="text-gray-300 hover:text-white text-sm transition">자료</a>
+          <a href="/lp20" class="text-gray-300 hover:text-white text-sm transition">전체보기</a>
+          <a href="/lp14" class="gradient-orange text-white px-5 py-2 rounded-full text-sm font-semibold hover:opacity-90 transition cta-pulse">
+            <i class="fas fa-phone-alt mr-1"></i>무료 상담 신청
+          </a>
+        </div>
+        <button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="md:hidden text-white">
+          <i class="fas fa-bars text-xl"></i>
+        </button>
+      </div>
+      <div id="mobile-menu" class="hidden md:hidden pb-4 border-t border-white/10 mt-2 pt-4">
+        <div class="flex flex-col gap-3">
+          <a href="/lp01" class="text-gray-300 hover:text-white text-sm py-1">소개</a>
+          <a href="/lp09" class="text-gray-300 hover:text-white text-sm py-1">후기</a>
+          <a href="/lp03" class="text-gray-300 hover:text-white text-sm py-1">무료 자료</a>
+          <a href="/lp20" class="text-gray-300 hover:text-white text-sm py-1">전체보기</a>
+          <a href="/lp14" class="gradient-orange text-white px-5 py-2.5 rounded-full text-sm font-semibold text-center mt-2">
+            <i class="fas fa-phone-alt mr-1"></i>무료 상담 신청
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>`
+}
+
+export function floatingCTA() {
+  return `
+  <div class="fixed bottom-6 right-6 z-50 flex flex-col gap-3">
+    <a href="/lp14" class="gradient-orange text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform cta-pulse" title="무료 상담 신청">
+      <i class="fas fa-headset text-xl"></i>
+    </a>
+    <a href="tel:${BRAND.phone}" class="bg-navy-500 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform" title="전화 상담">
+      <i class="fas fa-phone-alt text-xl"></i>
+    </a>
+  </div>`
+}
+
+export function footer() {
+  return `
+  <footer class="gradient-navy text-gray-400 pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="grid md:grid-cols-4 gap-10 mb-12">
+        <div class="md:col-span-1">
+          <div class="flex items-center gap-2 mb-4">
+            <div class="w-9 h-9 gradient-orange rounded-lg flex items-center justify-center">
+              <i class="fas fa-bolt text-white text-sm"></i>
+            </div>
+            <span class="text-white font-bold text-lg">다쏜다 창업</span>
+          </div>
+          <p class="text-sm leading-relaxed">통신 창업의 새로운 기준.<br>본사와 함께 빠르게 성장하세요.</p>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4 text-sm">알아보기</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="/lp01" class="hover:text-white transition">왜 다쏜다인가?</a></li>
+            <li><a href="/lp05" class="hover:text-white transition">수익 구조</a></li>
+            <li><a href="/lp04" class="hover:text-white transition">무점포 창업</a></li>
+            <li><a href="/lp03" class="hover:text-white transition">무료 전자책</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4 text-sm">신뢰 & 후기</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="/lp09" class="hover:text-white transition">점주 후기</a></li>
+            <li><a href="/lp07" class="hover:text-white transition">본사 지원</a></li>
+            <li><a href="/lp19" class="hover:text-white transition">120호점 돌파</a></li>
+            <li><a href="/lp20" class="hover:text-white transition">전체 보기</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4 text-sm">상담 신청</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="/lp14" class="hover:text-white transition">무료 상담 신청</a></li>
+            <li><a href="tel:${BRAND.phone}" class="hover:text-white transition"><i class="fas fa-phone-alt mr-1"></i>${BRAND.phone}</a></li>
+          </ul>
+          <div class="mt-4 flex gap-3">
+            <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-brand-orange transition"><i class="fab fa-instagram text-white"></i></a>
+            <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-brand-orange transition"><i class="fab fa-youtube text-white"></i></a>
+            <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-brand-orange transition"><i class="fas fa-comment text-white"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-xs">&copy; 2026 다쏜다 창업. All rights reserved.</p>
+        <div class="flex gap-4 text-xs">
+          <a href="#" class="hover:text-white transition">개인정보처리방침</a>
+          <a href="#" class="hover:text-white transition">이용약관</a>
+        </div>
+      </div>
+    </div>
+  </footer>`
+}
+
+export function sectionCTA(text: string = '무료 창업 상담 받기', sub: string = '지금 바로 전문 상담사와 1:1 상담을 받아보세요') {
+  return `
+  <section class="py-20 gradient-orange relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10">
+      <div class="absolute top-10 left-10 w-40 h-40 border-2 border-white rounded-full"></div>
+      <div class="absolute bottom-10 right-10 w-60 h-60 border-2 border-white rounded-full"></div>
+    </div>
+    <div class="max-w-3xl mx-auto text-center px-4 relative z-10">
+      <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">${text}</h2>
+      <p class="text-white/80 mb-8 text-lg">${sub}</p>
+      <a href="/lp14" class="inline-flex items-center gap-2 bg-white text-brand-orange px-8 py-4 rounded-full text-lg font-bold hover:bg-gray-100 transition shadow-xl">
+        <i class="fas fa-paper-plane"></i>
+        무료 상담 신청하기
+      </a>
+      <p class="text-white/60 text-sm mt-4"><i class="fas fa-clock mr-1"></i>평균 응답시간 30분 이내</p>
+    </div>
+  </section>`
+}
+
+export function nextPageBanner(nextSlug: string, nextTitle: string) {
+  return `
+  <section class="py-12 bg-navy-50">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+      <p class="text-gray-500 text-sm mb-2">다음 이야기</p>
+      <a href="/${nextSlug}" class="group inline-flex items-center gap-3 text-navy-500 hover:text-brand-orange transition">
+        <span class="text-xl md:text-2xl font-bold">${nextTitle}</span>
+        <i class="fas fa-arrow-right text-xl group-hover:translate-x-2 transition-transform"></i>
+      </a>
+    </div>
+  </section>`
+}
+
+export function trackingScript(pageSlug: string, funnelStage: string) {
+  return `
+  <script>
+    (function(){
+      const leadId = localStorage.getItem('dasonda_lead_id');
+      fetch('/api/track', {
+        method:'POST',
+        headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({page_slug:'${pageSlug}',funnel_stage:'${funnelStage}',lead_id:leadId?parseInt(leadId):null,referrer:document.referrer})
+      }).catch(()=>{});
+    })();
+    function trackCTA(slug){
+      const leadId=localStorage.getItem('dasonda_lead_id');
+      fetch('/api/cta-click',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({page_slug:slug,lead_id:leadId?parseInt(leadId):null})}).catch(()=>{});
+    }
+  </script>`
+}
+
+export function pageLayout(title: string, slug: string, stage: string, content: string, nextSlug?: string, nextTitle?: string) {
+  return `<!DOCTYPE html>
+<html lang="ko">
+<head>
+  ${baseHead(title)}
+</head>
+<body class="bg-white text-gray-800">
+  ${navbar(slug)}
+  <main class="pt-16">
+    ${content}
+    ${sectionCTA()}
+    ${nextSlug && nextTitle ? nextPageBanner(nextSlug, nextTitle) : ''}
+  </main>
+  ${footer()}
+  ${floatingCTA()}
+  ${trackingScript(slug, stage)}
+</body>
+</html>`
+}
