@@ -109,14 +109,71 @@ const bofuContent: Record<string, string> = {
               <p class="text-center text-gray-400 text-xs">신청 후 24시간 이내 연락드립니다</p>
             </form>
 
-            <div id="consultSuccess" class="hidden text-center py-12">
-              <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6"><i class="fas fa-check text-green-500 text-3xl"></i></div>
-              <h3 class="text-2xl font-black text-navy-900 mb-3">상담 신청이 완료되었습니다!</h3>
-              <p class="text-gray-500 mb-2">24시간 이내에 전문 상담사가 연락드립니다.</p>
-              <p class="text-gray-400 text-sm mb-8">그동안 다쏜다 창업에 대해 더 알아보세요</p>
+            <div id="consultSuccess" class="hidden py-8">
+              <div class="text-center mb-8">
+                <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6"><i class="fas fa-check text-green-500 text-3xl"></i></div>
+                <h3 class="text-2xl font-black text-navy-900 mb-3">상담 신청이 완료되었습니다!</h3>
+                <p class="text-gray-500">24시간 이내에 전문 상담사가 연락드립니다.</p>
+              </div>
+
+              <!-- 온라인 상담 선택 시 -->
+              <div id="success-online" class="hidden">
+                <div class="bg-brand-orange/5 border-2 border-brand-orange/20 rounded-2xl p-6 mb-4">
+                  <div class="flex items-center gap-3 mb-3">
+                    <div class="w-10 h-10 gradient-orange rounded-xl flex items-center justify-center"><i class="fas fa-video text-white"></i></div>
+                    <div>
+                      <h4 class="font-bold text-navy-900">온라인 줌 상담을 선택하셨군요!</h4>
+                      <p class="text-gray-500 text-xs">지금 바로 원하시는 시간에 예약하세요</p>
+                    </div>
+                  </div>
+                  <a href="https://leadgeny.kr/lpo.php?seq=4d7a51794d6a4179" target="_blank" rel="noopener"
+                    class="w-full gradient-orange text-white py-3.5 rounded-xl font-bold text-sm hover:opacity-90 transition flex items-center justify-center gap-2">
+                    <i class="fas fa-calendar-check"></i>줌 상담 일정 바로 예약하기
+                    <i class="fas fa-external-link-alt text-xs opacity-70"></i>
+                  </a>
+                </div>
+              </div>
+
+              <!-- 오프라인 상담 선택 시 -->
+              <div id="success-offline" class="hidden">
+                <div class="bg-navy-50 border-2 border-navy-500/20 rounded-2xl p-6 mb-4">
+                  <div class="flex items-center gap-3 mb-3">
+                    <div class="w-10 h-10 bg-navy-500 rounded-xl flex items-center justify-center"><i class="fas fa-building text-white"></i></div>
+                    <div>
+                      <h4 class="font-bold text-navy-900">본사 방문 상담을 선택하셨군요!</h4>
+                      <p class="text-gray-500 text-xs">방문 일정을 미리 잡아두시면 더 빠릅니다</p>
+                    </div>
+                  </div>
+                  <a href="https://script.google.com/macros/s/AKfycbz-lZhHuImzZbzdrXf7kbkwRXTXhkYEA1XfQWSmZ_rBzLaeaBWV4f4I6tLRcdG0EQLh/exec" target="_blank" rel="noopener"
+                    class="w-full bg-navy-500 text-white py-3.5 rounded-xl font-bold text-sm hover:bg-navy-600 transition flex items-center justify-center gap-2">
+                    <i class="fas fa-map-marker-alt"></i>방문 상담 일정 잡기
+                    <i class="fas fa-external-link-alt text-xs opacity-70"></i>
+                  </a>
+                </div>
+              </div>
+
+              <!-- 전화 상담 선택 시 -->
+              <div id="success-phone" class="hidden">
+                <div class="bg-green-50 border-2 border-green-200 rounded-2xl p-6 mb-4">
+                  <div class="flex items-center gap-3 mb-3">
+                    <div class="w-10 h-10 bg-green-500 rounded-xl flex items-center justify-center"><i class="fas fa-phone text-white"></i></div>
+                    <div>
+                      <h4 class="font-bold text-navy-900">전화 상담을 선택하셨군요!</h4>
+                      <p class="text-gray-500 text-xs">빠른 상담을 원하시면 직접 전화해보세요</p>
+                    </div>
+                  </div>
+                  <a href="tel:${BRAND.phone}"
+                    class="w-full bg-green-500 text-white py-3.5 rounded-xl font-bold text-sm hover:bg-green-600 transition flex items-center justify-center gap-2">
+                    <i class="fas fa-phone-alt"></i>${BRAND.phone} 바로 전화하기
+                  </a>
+                </div>
+              </div>
+
+              <!-- 공통 하단 -->
+              <p class="text-center text-gray-400 text-xs mt-4 mb-6">상담 예약은 선택사항이며, 신청만으로도 상담사가 연락드립니다</p>
               <div class="flex flex-col sm:flex-row gap-3 justify-center">
-                <a href="/lp12" class="bg-navy-500 text-white px-6 py-3 rounded-full font-bold text-sm"><i class="fas fa-star mr-1"></i>점주 성공 후기</a>
-                <a href="/lp20" class="bg-gray-100 text-navy-500 px-6 py-3 rounded-full font-bold text-sm"><i class="fas fa-th mr-1"></i>전체 보기</a>
+                <a href="/lp12" class="bg-gray-100 text-navy-500 px-6 py-3 rounded-full font-bold text-sm text-center"><i class="fas fa-star mr-1"></i>점주 성공 후기</a>
+                <a href="/lp20" class="bg-gray-100 text-navy-500 px-6 py-3 rounded-full font-bold text-sm text-center"><i class="fas fa-th mr-1"></i>전체 보기</a>
               </div>
             </div>
           </div>
@@ -128,15 +185,25 @@ const bofuContent: Record<string, string> = {
       document.getElementById('consultForm')?.addEventListener('submit', async(e)=>{
         e.preventDefault();
         const f = e.target;
+        const preferredType = f.preferred_type.value;
         const data = {
           name: f.name.value, phone: f.phone.value, email: f.email.value,
           region: f.region.value, business_type: f.business_type.value,
-          preferred_type: f.preferred_type.value, message: f.message.value
+          preferred_type: preferredType, message: f.message.value
         };
         try {
           const res = await fetch('/api/consultation',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
           const json = await res.json();
-          if(json.success){ localStorage.setItem('dasonda_lead_id',json.consultation_id); f.classList.add('hidden'); document.getElementById('consultSuccess').classList.remove('hidden'); trackCTA('lp14'); }
+          if(json.success){
+            localStorage.setItem('dasonda_lead_id',json.consultation_id);
+            f.classList.add('hidden');
+            document.getElementById('consultSuccess').classList.remove('hidden');
+            // 상담 유형에 맞는 안내 표시
+            const typeMap = {online:'success-online', offline:'success-offline', phone:'success-phone'};
+            const targetId = typeMap[preferredType] || 'success-online';
+            document.getElementById(targetId)?.classList.remove('hidden');
+            trackCTA('lp14');
+          }
           else { alert(json.error || '잠시 후 다시 시도해주세요.'); }
         } catch(e){ alert('네트워크 오류. 잠시 후 다시 시도해주세요.'); }
       });
