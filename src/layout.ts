@@ -40,7 +40,10 @@ export const LP_DATA = [
 
 const stageLabel = (stage: string) => {
   const map: Record<string, string> = {
-    tofu: '알아보기', mofu: '더 알아보기', bofu: '시작하기', post: '함께하기'
+    tofu: 'STEP 1: 왜 지금 다쏜다여야 하는가',
+    mofu: 'STEP 2: 진짜 되는 구조인지 데이터로 확인',
+    bofu: 'STEP 3: 리스크 최소화하고 시작하는 법',
+    post: 'STEP 4: 당신의 상권, 지금 선점하세요'
   }
   return map[stage] || ''
 }
@@ -110,13 +113,22 @@ export function navbar(currentSlug?: string) {
           <span class="text-white font-bold text-lg tracking-tight">다쏜다</span>
           <span class="text-gray-400 text-sm hidden sm:inline">창업</span>
         </a>
-        <div class="hidden md:flex items-center gap-6">
-          <a href="/lp01" class="text-gray-300 hover:text-white text-sm transition">소개</a>
-          <a href="/lp09" class="text-gray-300 hover:text-white text-sm transition">후기</a>
-          <a href="/lp03" class="text-gray-300 hover:text-white text-sm transition">자료</a>
-          <a href="/lp20" class="text-gray-300 hover:text-white text-sm transition">전체보기</a>
+        <div class="hidden md:flex items-center gap-5">
+          <a href="/lp03" class="text-gray-300 hover:text-white text-sm transition group relative">
+            <span>💰 수익 인증</span>
+            <span class="absolute -bottom-5 left-0 text-[10px] text-green-400 opacity-0 group-hover:opacity-100 transition whitespace-nowrap">평균 2분 소요</span>
+          </a>
+          <a href="/lp12" class="text-gray-300 hover:text-white text-sm transition group relative">
+            <span>⭐ 점주 후기</span>
+            <span class="absolute -bottom-5 left-0 text-[10px] text-green-400 opacity-0 group-hover:opacity-100 transition whitespace-nowrap">오늘 34명이 상담 신청</span>
+          </a>
+          <a href="/lp19" class="text-gray-300 hover:text-white text-sm transition group relative">
+            <span>🔥 창업 조건</span>
+            <span class="absolute -bottom-5 left-0 text-[10px] text-yellow-400 opacity-0 group-hover:opacity-100 transition whitespace-nowrap">⚠️ 인기 지역 마감 임박</span>
+          </a>
+          <a href="/lp20" class="text-gray-300 hover:text-white text-sm transition">📋 전체보기</a>
           <a href="/lp14" class="gradient-orange text-white px-5 py-2 rounded-full text-sm font-semibold hover:opacity-90 transition cta-pulse">
-            <i class="fas fa-phone-alt mr-1"></i>무료 상담 신청
+            <i class="fas fa-paper-plane mr-1"></i>지금 상담 신청
           </a>
         </div>
         <button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="md:hidden text-white">
@@ -124,13 +136,22 @@ export function navbar(currentSlug?: string) {
         </button>
       </div>
       <div id="mobile-menu" class="hidden md:hidden pb-4 border-t border-white/10 mt-2 pt-4">
-        <div class="flex flex-col gap-3">
-          <a href="/lp01" class="text-gray-300 hover:text-white text-sm py-1">소개</a>
-          <a href="/lp09" class="text-gray-300 hover:text-white text-sm py-1">후기</a>
-          <a href="/lp03" class="text-gray-300 hover:text-white text-sm py-1">무료 자료</a>
-          <a href="/lp20" class="text-gray-300 hover:text-white text-sm py-1">전체보기</a>
+        <div class="flex flex-col gap-2">
+          <a href="/lp03" class="text-gray-300 hover:text-white text-sm py-2 flex justify-between items-center">
+            <span>💰 수익 인증</span>
+            <span class="text-[10px] text-green-400">평균 2분 소요</span>
+          </a>
+          <a href="/lp12" class="text-gray-300 hover:text-white text-sm py-2 flex justify-between items-center">
+            <span>⭐ 점주 후기</span>
+            <span class="text-[10px] text-green-400">오늘 34명이 상담 신청</span>
+          </a>
+          <a href="/lp19" class="text-gray-300 hover:text-white text-sm py-2 flex justify-between items-center">
+            <span>🔥 창업 조건</span>
+            <span class="text-[10px] text-yellow-400">⚠️ 인기 지역 마감 임박</span>
+          </a>
+          <a href="/lp20" class="text-gray-300 hover:text-white text-sm py-2">📋 전체보기</a>
           <a href="/lp14" class="gradient-orange text-white px-5 py-2.5 rounded-full text-sm font-semibold text-center mt-2">
-            <i class="fas fa-phone-alt mr-1"></i>무료 상담 신청
+            <i class="fas fa-paper-plane mr-1"></i>지금 상담 신청
           </a>
         </div>
       </div>
@@ -165,20 +186,20 @@ export function footer() {
           <p class="text-sm leading-relaxed">통신 창업의 새로운 기준.<br>본사와 함께 빠르게 성장하세요.</p>
         </div>
         <div>
-          <h4 class="text-white font-semibold mb-4 text-sm">알아보기</h4>
+          <h4 class="text-white font-semibold mb-4 text-sm">왜 다쏜다인가</h4>
           <ul class="space-y-2 text-sm">
-            <li><a href="/lp01" class="hover:text-white transition">왜 다쏜다인가?</a></li>
-            <li><a href="/lp05" class="hover:text-white transition">수익 구조</a></li>
+            <li><a href="/lp03" class="hover:text-white transition">💰 수익 구조의 비밀</a></li>
+            <li><a href="/lp01" class="hover:text-white transition">200호점 성장 비결</a></li>
+            <li><a href="/lp05" class="hover:text-white transition">5대 수익원</a></li>
             <li><a href="/lp04" class="hover:text-white transition">무점포 창업</a></li>
-            <li><a href="/lp03" class="hover:text-white transition">무료 전자책</a></li>
           </ul>
         </div>
         <div>
-          <h4 class="text-white font-semibold mb-4 text-sm">신뢰 & 후기</h4>
+          <h4 class="text-white font-semibold mb-4 text-sm">데이터로 확인</h4>
           <ul class="space-y-2 text-sm">
-            <li><a href="/lp09" class="hover:text-white transition">점주 후기</a></li>
-            <li><a href="/lp07" class="hover:text-white transition">본사 지원</a></li>
-            <li><a href="/lp19" class="hover:text-white transition">120호점 돌파</a></li>
+            <li><a href="/lp12" class="hover:text-white transition">⭐ 점주 수익 후기</a></li>
+            <li><a href="/lp13" class="hover:text-white transition">부업 점주 후기</a></li>
+            <li><a href="/lp09" class="hover:text-white transition">월 980만원 사례</a></li>
             <li><a href="/lp20" class="hover:text-white transition">전체 보기</a></li>
           </ul>
         </div>
