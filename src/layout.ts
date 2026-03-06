@@ -200,6 +200,7 @@ export function footer() {
         <div class="flex gap-4 text-xs">
           <a href="#" class="hover:text-white transition">개인정보처리방침</a>
           <a href="#" class="hover:text-white transition">이용약관</a>
+          <a href="/admin" class="hover:text-white transition"><i class="fas fa-lock text-[10px] mr-0.5"></i>관리자</a>
         </div>
       </div>
     </div>
