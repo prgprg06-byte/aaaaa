@@ -243,11 +243,25 @@ const tofuContent: Record<string, string> = {
                 <button type="submit" class="w-full gradient-orange text-white py-3.5 rounded-xl font-bold text-lg hover:opacity-90 transition cta-pulse"><i class="fas fa-download mr-2"></i>무료 전자책 받기</button>
                 <p class="text-center text-gray-400 text-xs">스팸 없음 · 언제든 수신 거부 가능</p>
               </form>
-              <div id="leadMagnetSuccess" class="hidden text-center py-8">
-                <div class="w-14 h-14 bg-green-500/20 rounded-full flex items-center justify-center mx-auto mb-3"><i class="fas fa-check text-green-400 text-2xl"></i></div>
-                <h4 class="text-lg font-bold mb-2">전자책이 발송되었습니다!</h4>
-                <p class="text-gray-500 text-sm mb-4">이메일을 확인해주세요</p>
-                <a href="/lp14" class="inline-block gradient-orange text-white px-6 py-2.5 rounded-full font-bold text-sm">무료 상담도 받아보기</a>
+              <div id="leadMagnetSuccess" class="hidden py-6">
+                <div class="text-center mb-5">
+                  <div class="w-14 h-14 bg-green-500/20 rounded-full flex items-center justify-center mx-auto mb-3"><i class="fas fa-check text-green-400 text-2xl"></i></div>
+                  <h4 class="text-lg font-bold text-navy-900 mb-1">전자책 다운로드 준비 완료!</h4>
+                  <p class="text-gray-400 text-sm">아래 버튼을 눌러 바로 받아보세요</p>
+                </div>
+
+                <a href="/ebook/dasonda-ebook.pdf" download="다쏜다_창업_생존전략_리포트.pdf"
+                  class="w-full gradient-orange text-white py-3.5 rounded-xl font-bold text-base hover:opacity-90 transition flex items-center justify-center gap-2 mb-5">
+                  <i class="fas fa-file-pdf"></i>PDF 다운로드하기
+                </a>
+
+                <div class="bg-navy-50 rounded-xl p-4 border border-navy-500/10">
+                  <p class="text-navy-900 font-bold text-sm mb-1"><i class="fas fa-lightbulb text-brand-orange mr-1"></i>전자책만으로는 부족합니다</p>
+                  <p class="text-gray-500 text-xs mb-3">실제 수익 구조와 최신 정책은<br>1:1 무료 상담에서 자세히 공개됩니다</p>
+                  <a href="/lp14" class="w-full bg-navy-500 text-white py-2.5 rounded-lg font-bold text-sm hover:bg-navy-600 transition flex items-center justify-center gap-1.5">
+                    <i class="fas fa-headset"></i>무료 상담 신청하기
+                  </a>
+                </div>
               </div>
             </div>
           </div>
