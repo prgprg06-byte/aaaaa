@@ -19,7 +19,7 @@ export const LP_DATA = [
   { slug: 'lp01', num: '01', title: '4개월 만에 200호점! 다쏜다 창업, 왜 이렇게 빠르게 성장했을까?', stage: 'tofu' },
   { slug: 'lp02', num: '02', title: '왜 다쏜다인가? 다른 곳과 뭐가 다를까요 (5가지 차이)', stage: 'tofu' },
   { slug: 'lp03', num: '03', title: '첫 달에 4,700만원요? 실제 점주님의 생생한 후기', stage: 'tofu' },
-  { slug: 'lp04', num: '04', title: '매장 없이, 부업으로도 됩니다! 무점포 창업의 비밀', stage: 'tofu' },
+  { slug: 'lp04', num: '04', title: '매장 없이, 부업으로도 됩니다! 직장인 월350만·육아맘 월240만 실제 후기', stage: 'tofu' },
   { slug: 'lp05', num: '05', title: '다쏜다의 5대 수익원 - 고객 1명 = 수익 5배', stage: 'tofu' },
   { slug: 'lp06', num: '06', title: '이미 사업 중이신가요? 겸업으로 추가 수익 만들기', stage: 'tofu' },
   { slug: 'lp07', num: '07', title: '첫 달 문의 50건+! 본사 마케팅 지원의 힘', stage: 'mofu' },

@@ -400,71 +400,184 @@ const tofuContent: Record<string, string> = {
     </script>`,
 
   lp04: `
+    <!-- Hero: 다쏜다 창업레터 2 -->
     <section class="gradient-navy relative overflow-hidden py-24 md:py-32">
+      <div class="absolute inset-0 opacity-5"><div class="absolute top-20 right-20 w-96 h-96 bg-brand-orange rounded-full blur-3xl"></div></div>
       <div class="max-w-5xl mx-auto px-4 text-center relative z-10 animate-fade-in">
-        <span class="inline-block bg-green-500/20 text-green-300 px-4 py-1.5 rounded-full text-sm font-medium mb-6"><i class="fas fa-home mr-1"></i>무점포 창업</span>
+        <span class="inline-block bg-green-500/20 text-green-300 px-4 py-1.5 rounded-full text-sm font-medium mb-6"><i class="fas fa-newspaper mr-1"></i>다쏜다 창업레터 2</span>
         <h1 class="text-4xl md:text-5xl font-black text-white leading-tight mb-6">매장 없이, 부업으로도 됩니다!<br><span class="text-brand-orange">무점포 창업의 비밀</span></h1>
-        <p class="text-gray-300 text-lg max-w-2xl mx-auto">보증금도, 월세도, 인테리어비도 필요 없습니다.<br>스마트폰과 노트북만 있으면 시작할 수 있습니다.</p>
+        <p class="text-gray-300 text-lg max-w-2xl mx-auto mb-8">직장인 부업 월 350만원, 육아맘 부업 월 240만원<br>실제 점주님들의 이야기를 들어보세요.</p>
+        <div class="flex justify-center gap-6">
+          <div class="glass rounded-xl px-6 py-3 text-center">
+            <p class="text-2xl font-black text-brand-orange">350만원</p>
+            <p class="text-gray-400 text-xs">직장인 부업</p>
+          </div>
+          <div class="glass rounded-xl px-6 py-3 text-center">
+            <p class="text-2xl font-black text-brand-orange">240만원</p>
+            <p class="text-gray-400 text-xs">육아맘 부업</p>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="py-20 bg-white">
-      <div class="max-w-6xl mx-auto px-4">
-        <div class="grid md:grid-cols-3 gap-8 mb-16">
-          <div class="card-hover bg-white rounded-2xl p-8 border border-gray-100 text-center">
-            <div class="w-16 h-16 bg-red-50 rounded-2xl flex items-center justify-center mx-auto mb-6"><i class="fas fa-times text-red-400 text-2xl"></i></div>
-            <h3 class="font-bold text-lg mb-2 text-navy-900">보증금 X</h3>
-            <p class="text-gray-500 text-sm">별도의 보증금이 필요 없습니다</p>
+    <!-- 꼭 매장이 있어야 하나요? -->
+    <section class="py-16 bg-white">
+      <div class="max-w-4xl mx-auto px-4">
+        <h2 class="text-3xl md:text-4xl font-black text-navy-900 mb-6">꼭 매장이<br><span class="text-brand-orange">있어야 하나요?</span></h2>
+        <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100">
+          <p class="text-2xl font-bold text-navy-900 mb-4">아니요. 없어도 됩니다.</p>
+          <p class="text-gray-600 text-lg leading-relaxed mb-2">다쏜다는 <strong class="text-brand-orange">무점포 창업</strong>이 가능합니다.</p>
+          <div class="flex flex-wrap gap-3 mt-4">
+            <span class="bg-brand-orange/10 text-brand-orange px-4 py-2 rounded-full text-sm font-medium">집에서, 틈틈이</span>
+            <span class="bg-green-50 text-green-600 px-4 py-2 rounded-full text-sm font-medium">고정비용 0원</span>
           </div>
-          <div class="card-hover bg-white rounded-2xl p-8 border border-gray-100 text-center">
-            <div class="w-16 h-16 bg-red-50 rounded-2xl flex items-center justify-center mx-auto mb-6"><i class="fas fa-times text-red-400 text-2xl"></i></div>
-            <h3 class="font-bold text-lg mb-2 text-navy-900">월세 X</h3>
-            <p class="text-gray-500 text-sm">고정 비용 부담이 없습니다</p>
+          <p class="text-gray-500 text-sm mt-4">임대료 없음. 인테리어 없음.<br>카톡으로 상담하고, 계약 진행하면 끝.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 고객정보만 넘기면 본사가 -->
+    <section class="py-16 bg-gray-50">
+      <div class="max-w-4xl mx-auto px-4">
+        <h2 class="text-3xl md:text-4xl font-black text-navy-900 mb-6">고객정보만 넘기면<br><span class="text-brand-orange">나머지는 본사가</span></h2>
+        <div class="bg-white rounded-2xl p-8 border border-gray-100 shadow-sm mb-8">
+          <p class="text-gray-600 text-lg leading-relaxed mb-4">복잡한 거 다 할 필요 없어요.</p>
+          <p class="text-gray-600 leading-relaxed mb-4">고객이 어떤 핸드폰을 원하는지<br>작성된 신청서만 본사에 넘기면 됩니다.</p>
+          <p class="text-gray-600 leading-relaxed mb-4"><strong class="text-navy-900">개통, 배송, CS까지</strong><br>나머지는 본사가 알아서 진행합니다.</p>
+          <div class="bg-brand-orange/5 rounded-xl p-4 border border-brand-orange/10 mt-4">
+            <p class="text-brand-orange font-bold"><i class="fas fa-hand-point-right mr-2"></i>점주님은 고객 상담에만 집중하세요.</p>
           </div>
-          <div class="card-hover bg-white rounded-2xl p-8 border border-gray-100 text-center">
-            <div class="w-16 h-16 bg-red-50 rounded-2xl flex items-center justify-center mx-auto mb-6"><i class="fas fa-times text-red-400 text-2xl"></i></div>
-            <h3 class="font-bold text-lg mb-2 text-navy-900">인테리어비 X</h3>
-            <p class="text-gray-500 text-sm">집에서 바로 시작 가능합니다</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 비대면 판매 권한 -->
+    <section class="py-16 bg-white">
+      <div class="max-w-4xl mx-auto px-4">
+        <h2 class="text-3xl md:text-4xl font-black text-navy-900 mb-6">비대면 판매 권한<br><span class="text-brand-orange">무료로 드립니다</span></h2>
+        <p class="text-gray-500 text-lg mb-8">온라인 비대면 사전승낙서.<br>고객을 직접 만나지 않아도 핸드폰을 판매할 수 있는 권한입니다.</p>
+
+        <div class="space-y-4 mb-8">
+          <div class="flex items-center gap-4 bg-red-50 rounded-xl p-5 border border-red-100">
+            <div class="w-10 h-10 bg-red-100 rounded-lg flex items-center justify-center flex-shrink-0"><i class="fas fa-times text-red-500"></i></div>
+            <div><p class="font-bold text-navy-900">일반 매장형 창업</p><p class="text-gray-500 text-sm">아예 발급 지원 안 됨</p></div>
+          </div>
+          <div class="flex items-center gap-4 bg-red-50 rounded-xl p-5 border border-red-100">
+            <div class="w-10 h-10 bg-red-100 rounded-lg flex items-center justify-center flex-shrink-0"><i class="fas fa-times text-red-500"></i></div>
+            <div><p class="font-bold text-navy-900">타 업체</p><p class="text-gray-500 text-sm">140만원 별도</p></div>
+          </div>
+          <div class="flex items-center gap-4 bg-green-50 rounded-xl p-5 border-2 border-green-200">
+            <div class="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0"><i class="fas fa-check text-green-500"></i></div>
+            <div><p class="font-bold text-navy-900">다쏜다</p><p class="text-brand-orange font-bold text-sm">무료 발급 지원</p></div>
           </div>
         </div>
 
-        <div class="bg-navy-50 rounded-2xl p-8 md:p-12 mb-12">
-          <h3 class="text-2xl font-black text-navy-900 text-center mb-8">무점포 비대면 개통 <span class="text-brand-orange">프로세스</span></h3>
-          <div class="grid md:grid-cols-5 gap-6">
-            <div class="text-center">
-              <div class="w-14 h-14 gradient-orange rounded-full flex items-center justify-center mx-auto mb-3 text-white text-xl font-black">1</div>
-              <h4 class="font-bold text-navy-900 text-sm mb-1">고객 상담</h4>
-              <p class="text-gray-500 text-xs">전화·카카오톡</p>
-            </div>
-            <div class="text-center">
-              <div class="w-14 h-14 gradient-orange rounded-full flex items-center justify-center mx-auto mb-3 text-white text-xl font-black">2</div>
-              <h4 class="font-bold text-navy-900 text-sm mb-1">QR 접수</h4>
-              <p class="text-gray-500 text-xs">간편 QR 신청서</p>
-            </div>
-            <div class="text-center">
-              <div class="w-14 h-14 gradient-orange rounded-full flex items-center justify-center mx-auto mb-3 text-white text-xl font-black">3</div>
-              <h4 class="font-bold text-navy-900 text-sm mb-1">전자서명</h4>
-              <p class="text-gray-500 text-xs">비대면 계약</p>
-            </div>
-            <div class="text-center">
-              <div class="w-14 h-14 gradient-orange rounded-full flex items-center justify-center mx-auto mb-3 text-white text-xl font-black">4</div>
-              <h4 class="font-bold text-navy-900 text-sm mb-1">택배 배송</h4>
-              <p class="text-gray-500 text-xs">단말기 배송</p>
-            </div>
-            <div class="text-center">
-              <div class="w-14 h-14 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-3 text-white text-xl font-black">5</div>
-              <h4 class="font-bold text-navy-900 text-sm mb-1">비대면 개통</h4>
-              <p class="text-gray-500 text-xs">개통 완료!</p>
-            </div>
+        <div class="bg-navy-50 rounded-2xl p-6 border border-navy-500/10">
+          <p class="text-gray-600 leading-relaxed mb-2">매장 운영만 해도 되고,<br>온라인 판매만 해도 되고,<br>둘 다 해도 됩니다.</p>
+          <p class="text-navy-900 font-bold mt-3">특히 온라인 판매는<br><span class="text-brand-orange">전국 대상으로 판매</span>할 수 있어요.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 점주 후기 ① 직장인 -->
+    <section class="py-16 bg-gray-50">
+      <div class="max-w-4xl mx-auto px-4">
+        <div class="flex items-center gap-3 mb-8">
+          <span class="text-2xl">💬</span>
+          <h2 class="text-2xl font-bold text-navy-900">점주 후기 ①</h2>
+        </div>
+        <h3 class="text-3xl md:text-4xl font-black text-navy-900 mb-8">"직장 다니면서<br><span class="text-brand-orange">월 350만원"</span></h3>
+
+        <div class="bg-white rounded-2xl p-6 md:p-8 border border-gray-100 shadow-sm space-y-4">
+          <p class="text-gray-600 leading-relaxed"><strong class="text-navy-900">전북</strong>에서 직장 다니면서 부업으로 해요.</p>
+          <p class="text-gray-600 leading-relaxed">퇴근하고 저녁에 2~3시간, 주말에 틈틈이 하는 정도입니다.</p>
+          <p class="text-gray-600 leading-relaxed">낮에 전화 못 받아도 괜찮아요. <strong class="text-brand-orange">고객정보만 넘기면 본사에서 알아서 진행</strong>해주니까요.</p>
+          <p class="text-gray-600 leading-relaxed">가끔 부업이 본업 월급보다 많이 벌릴 때도 있어요.</p>
+          <div class="bg-brand-orange/5 rounded-xl p-5 border border-brand-orange/10 mt-4">
+            <p class="text-gray-700 leading-relaxed italic">"처음엔 용돈벌이로 시작했는데, <strong class="text-brand-orange text-xl">월 350만원</strong> 정도 나옵니다. 부업치고 꽤 짭짤하죠?"</p>
           </div>
-          <p class="text-center text-gray-500 text-sm mt-6">점주님은 <strong class="text-brand-orange">상담만 하면 됩니다.</strong> 나머지는 시스템이 처리합니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 점주 후기 ② 육아맘 -->
+    <section class="py-16 bg-white">
+      <div class="max-w-4xl mx-auto px-4">
+        <div class="flex items-center gap-3 mb-8">
+          <span class="text-2xl">💬</span>
+          <h2 class="text-2xl font-bold text-navy-900">점주 후기 ②</h2>
+        </div>
+        <h3 class="text-3xl md:text-4xl font-black text-navy-900 mb-8">"육아하면서<br><span class="text-brand-orange">월 240만원"</span></h3>
+
+        <div class="bg-gray-50 rounded-2xl p-6 md:p-8 border border-gray-100 shadow-sm space-y-4">
+          <p class="text-gray-600 leading-relaxed"><strong class="text-navy-900">양주</strong>에서 육아하면서 틈틈이 해요.</p>
+          <p class="text-gray-600 leading-relaxed">하루 2~3시간 정도, 아이 재울 때 카톡 상담하는 수준입니다.</p>
+          <p class="text-gray-600 leading-relaxed"><strong class="text-brand-orange">무점포라 고정비용 0원</strong>이고, 집에서 할 수 있어서 가능한 거예요.</p>
+          <p class="text-gray-600 leading-relaxed">남편이 처음엔 "그게 되겠어?" 했는데, 지금은 "잘했다"고 해요.</p>
+          <div class="bg-brand-orange/5 rounded-xl p-5 border border-brand-orange/10 mt-4">
+            <p class="text-gray-700 leading-relaxed italic">"<strong class="text-brand-orange text-xl">월 240만원.</strong> 육아하면서 이 정도면 괜찮죠?"</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 그래서 부업으로도 되는 겁니다 -->
+    <section class="py-16 bg-gray-50">
+      <div class="max-w-4xl mx-auto px-4">
+        <h2 class="text-3xl md:text-4xl font-black text-navy-900 mb-8">그래서<br><span class="text-brand-orange">부업으로도 되는 겁니다</span></h2>
+        <div class="space-y-3 mb-8">
+          <div class="flex items-center gap-3 bg-white rounded-xl p-4 border border-gray-100"><i class="fas fa-check-circle text-green-500 text-lg flex-shrink-0"></i><span class="text-navy-900 font-medium">매장 없이도 가능하고,</span></div>
+          <div class="flex items-center gap-3 bg-white rounded-xl p-4 border border-gray-100"><i class="fas fa-check-circle text-green-500 text-lg flex-shrink-0"></i><span class="text-navy-900 font-medium">고정비용 0원이고,</span></div>
+          <div class="flex items-center gap-3 bg-white rounded-xl p-4 border border-gray-100"><i class="fas fa-check-circle text-green-500 text-lg flex-shrink-0"></i><span class="text-navy-900 font-medium">신청서만 넘기면 본사가 진행하고,</span></div>
+          <div class="flex items-center gap-3 bg-white rounded-xl p-4 border border-gray-100"><i class="fas fa-check-circle text-green-500 text-lg flex-shrink-0"></i><span class="text-navy-900 font-medium">비대면 판매 권한까지 무료.</span></div>
+        </div>
+        <p class="text-gray-600 text-lg"><strong class="text-navy-900">직장인도, 육아맘도</strong><br>틈틈이 할 수 있는 이유입니다.</p>
+
+        <!-- 다음 레터 예고 -->
+        <div class="bg-navy-50 rounded-2xl p-6 border border-navy-500/10 mt-10">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="text-xl">📬</span>
+            <h4 class="font-bold text-navy-900">다음 창업레터 예고</h4>
+          </div>
+          <p class="text-gray-600 text-sm mb-1"><strong>창업레터 5</strong> | 본사 지원</p>
+          <p class="text-gray-500 text-sm">전산, CS, 마케팅...<br>무경험자도 70%가 성공하는 이유</p>
+          <a href="/lp05" class="inline-flex items-center gap-2 text-brand-orange font-semibold text-sm mt-3 hover:underline">
+            <i class="fas fa-arrow-right"></i>미리 보기
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA: 상담 & 전자책 -->
+    <section class="py-16 bg-white">
+      <div class="max-w-5xl mx-auto px-4">
+        <div class="text-center mb-10">
+          <h2 class="text-2xl md:text-3xl font-black text-navy-900 mb-3">망설이는 사이에 우리 동네 마감됩니다.<br><span class="text-brand-orange">일단 상담부터 신청하세요!</span></h2>
+          <p class="text-gray-500">원하시는 버튼을 지금 클릭하세요</p>
         </div>
 
-        <div class="bg-brand-orange/5 border-2 border-brand-orange/20 rounded-2xl p-8 text-center">
-          <p class="text-lg text-gray-600 mb-2">무점포 창업 실제 수익</p>
-          <p class="text-5xl font-black text-brand-orange mb-2">월 980만원</p>
-          <p class="text-gray-500 mb-6">경북 점주님 · 무점포 · 비대면 운영</p>
-          <a href="/lp14" class="gradient-orange text-white px-8 py-4 rounded-full font-bold inline-flex items-center gap-2 cta-pulse" onclick="trackCTA('lp04')"><i class="fas fa-paper-plane"></i>무점포 창업 상담 받기</a>
+        <div class="grid md:grid-cols-2 gap-6 mb-12">
+          <a href="/lp14" onclick="trackCTA('lp04')" class="card-hover block bg-gradient-to-br from-navy-500 to-navy-800 rounded-2xl p-8 text-center text-white">
+            <div class="w-16 h-16 bg-brand-orange/20 rounded-2xl flex items-center justify-center mx-auto mb-4"><i class="fas fa-headset text-brand-orange text-2xl"></i></div>
+            <h3 class="text-xl font-bold mb-2">본사와의 창업상담 예약하기</h3>
+            <p class="text-gray-400 text-sm mb-4">전화 또는 카카오톡으로 편하게</p>
+            <span class="gradient-orange text-white px-6 py-3 rounded-full font-bold inline-block cta-pulse">지금 상담 예약 <i class="fas fa-arrow-right ml-1"></i></span>
+          </a>
+          <a href="/lp03" class="card-hover block bg-white rounded-2xl p-8 text-center border border-gray-200">
+            <div class="w-16 h-16 bg-brand-orange/10 rounded-2xl flex items-center justify-center mx-auto mb-4"><i class="fas fa-book-open text-brand-orange text-2xl"></i></div>
+            <h3 class="text-xl font-bold text-navy-900 mb-2">다쏜다 창업의 모든것 더 알아보기</h3>
+            <p class="text-gray-400 text-sm mb-4">무료 전자책으로 먼저 확인하세요</p>
+            <span class="bg-navy-500 text-white px-6 py-3 rounded-full font-bold inline-block hover:bg-navy-600 transition">전자책 받기 <i class="fas fa-arrow-right ml-1"></i></span>
+          </a>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="tel:1688-2533" class="inline-flex items-center justify-center gap-2 bg-navy-500 text-white px-6 py-3 rounded-full font-bold hover:bg-navy-600 transition">
+            <i class="fas fa-phone-alt"></i>전화상담 1688-2533
+          </a>
+          <a href="http://pf.kakao.com/_xgDKYn/chat" target="_blank" class="inline-flex items-center justify-center gap-2 bg-yellow-400 text-gray-900 px-6 py-3 rounded-full font-bold hover:bg-yellow-500 transition">
+            <i class="fas fa-comment"></i>카톡상담
+          </a>
         </div>
       </div>
     </section>`,
