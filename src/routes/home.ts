@@ -19,7 +19,7 @@ export function homePage() {
         <div class="grid md:grid-cols-2 gap-12 items-center">
           <div class="animate-fade-in">
             <div class="inline-flex items-center gap-2 bg-brand-orange/20 text-brand-orange px-4 py-1.5 rounded-full text-sm font-medium mb-6">
-              <i class="fas fa-fire"></i> 120호점 돌파! 빠르게 성장 중
+              <i class="fas fa-fire"></i> 4개월 만에 200호점 돌파!
             </div>
             <h1 class="text-4xl md:text-5xl lg:text-6xl font-black text-white leading-tight mb-6">
               다쏜다 창업,<br>
@@ -27,7 +27,7 @@ export function homePage() {
               성장했을까?
             </h1>
             <p class="text-gray-300 text-lg md:text-xl mb-8 leading-relaxed">
-              월 매출 500~3,000만원 1인 지식창업가를 위한<br>
+              전국 200+ 점주님이 선택한<br>
               <strong class="text-white">본사 지원형 통신 창업</strong> 시스템
             </p>
             <div class="flex flex-col sm:flex-row gap-4">
@@ -65,7 +65,7 @@ export function homePage() {
                 </div>
               </div>
               <div class="absolute -top-4 -right-4 bg-green-500 text-white px-4 py-2 rounded-full text-sm font-bold floating">
-                <i class="fas fa-chart-line mr-1"></i>120호점+
+                <i class="fas fa-chart-line mr-1"></i>200호점+
               </div>
             </div>
           </div>
@@ -78,7 +78,7 @@ export function homePage() {
       <div class="max-w-7xl mx-auto px-4 sm:px-6">
         <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
           <div class="card-hover p-4">
-            <p class="text-3xl md:text-4xl font-black text-brand-orange">120+</p>
+            <p class="text-3xl md:text-4xl font-black text-brand-orange">200+</p>
             <p class="text-gray-500 text-sm mt-1">개설 매장</p>
           </div>
           <div class="card-hover p-4">

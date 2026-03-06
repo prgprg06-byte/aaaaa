@@ -115,7 +115,7 @@ const bofuContent: Record<string, string> = {
               <p class="text-gray-500 mb-2">24시간 이내에 전문 상담사가 연락드립니다.</p>
               <p class="text-gray-400 text-sm mb-8">그동안 다쏜다 창업에 대해 더 알아보세요</p>
               <div class="flex flex-col sm:flex-row gap-3 justify-center">
-                <a href="/lp09" class="bg-navy-500 text-white px-6 py-3 rounded-full font-bold text-sm"><i class="fas fa-star mr-1"></i>점주 후기 보기</a>
+                <a href="/lp12" class="bg-navy-500 text-white px-6 py-3 rounded-full font-bold text-sm"><i class="fas fa-star mr-1"></i>점주 성공 후기</a>
                 <a href="/lp20" class="bg-gray-100 text-navy-500 px-6 py-3 rounded-full font-bold text-sm"><i class="fas fa-th mr-1"></i>전체 보기</a>
               </div>
             </div>
@@ -145,41 +145,76 @@ const bofuContent: Record<string, string> = {
   lp15: `
     <section class="gradient-navy relative overflow-hidden py-24 md:py-32">
       <div class="max-w-5xl mx-auto px-4 text-center relative z-10 animate-fade-in">
-        <span class="inline-block bg-green-500/20 text-green-300 px-4 py-1.5 rounded-full text-sm font-medium mb-6"><i class="fas fa-file-contract mr-1"></i>행정 지원</span>
-        <h1 class="text-4xl md:text-5xl font-black text-white leading-tight mb-6">승낙서? 보증보험?<br><span class="text-brand-orange">본사가 다 도와드려요</span></h1>
-        <p class="text-gray-300 text-lg max-w-2xl mx-auto">복잡한 행정 절차, 걱정하지 마세요. 본사가 A부터 Z까지 처리합니다.</p>
+        <span class="inline-block bg-amber-500/20 text-amber-300 px-4 py-1.5 rounded-full text-sm font-medium mb-6"><i class="fas fa-cubes mr-1"></i>크로스셀링</span>
+        <h1 class="text-4xl md:text-5xl font-black text-white leading-tight mb-6">한 고객에게<br><span class="text-brand-orange">3번 팔기!</span> 수익 극대화</h1>
+        <p class="text-gray-300 text-lg max-w-2xl mx-auto">다쏜다의 핵심 경쟁력. 휴대폰 + 인터넷 + 렌탈로 객단가를 3배 올리는 전략</p>
       </div>
     </section>
 
     <section class="py-20 bg-white">
       <div class="max-w-5xl mx-auto px-4">
-        <div class="grid md:grid-cols-2 gap-12 items-center">
-          <div>
-            <h2 class="text-2xl font-black text-navy-900 mb-6">본사가 <span class="text-brand-orange">대행하는 것들</span></h2>
-            <div class="space-y-4">
-              ${['통신사 승낙서 발급','보증보험 가입 안내 및 대행','사업자등록증 발급 가이드','매장 계약 검토 (매장형)','인테리어 설계 및 시공 (매장형)','POS 시스템 설치','초기 재고 세팅'].map(item =>
-                `<div class="flex items-center gap-3 bg-green-50 rounded-xl p-4"><i class="fas fa-check-circle text-green-500"></i><span class="font-medium text-navy-900">${item}</span></div>`
-              ).join('')}
+        <!-- 크로스셀 플로우 -->
+        <div class="bg-gray-50 rounded-2xl p-8 md:p-12 mb-16">
+          <h3 class="text-xl font-black text-navy-900 text-center mb-8">고객 1명 방문 → <span class="text-brand-orange">계약 3건</span> 시나리오</h3>
+          <div class="max-w-2xl mx-auto space-y-4">
+            <div class="flex items-center gap-4 bg-white rounded-xl p-5 border border-gray-100">
+              <div class="w-10 h-10 gradient-orange rounded-lg flex items-center justify-center text-white font-bold flex-shrink-0">1</div>
+              <div class="flex-1"><p class="font-bold text-navy-900">휴대폰 개통 계약</p><p class="text-gray-400 text-xs">고객이 원래 온 목적</p></div>
+              <span class="font-black text-brand-orange">계약 1</span>
+            </div>
+            <div class="flex items-center gap-4 bg-white rounded-xl p-5 border border-gray-100">
+              <div class="w-10 h-10 gradient-orange rounded-lg flex items-center justify-center text-white font-bold flex-shrink-0">2</div>
+              <div class="flex-1"><p class="font-bold text-navy-900">"인터넷도 같이 하면 할인되세요"</p><p class="text-gray-400 text-xs">자연스러운 결합 제안</p></div>
+              <span class="font-black text-blue-500">계약 2</span>
+            </div>
+            <div class="flex items-center gap-4 bg-brand-orange/5 rounded-xl p-5 border-2 border-brand-orange/20">
+              <div class="w-10 h-10 gradient-orange rounded-lg flex items-center justify-center text-white font-bold flex-shrink-0">3</div>
+              <div class="flex-1"><p class="font-bold text-navy-900">"공기청정기 렌탈도 할인 중이에요"</p><p class="text-gray-400 text-xs">추가 렌탈 상품 제안</p></div>
+              <span class="font-black text-green-500">계약 3</span>
+            </div>
+            <div class="bg-navy-500 rounded-xl p-5 text-center text-white mt-6">
+              <p class="text-sm mb-1">고객 1명당 총 계약</p>
+              <p class="text-3xl font-black text-brand-orange">3건 = 매출 3배</p>
+              <p class="text-gray-300 text-xs mt-1">일반 대리점 (폰만 판매) 대비 약 3배 수익</p>
             </div>
           </div>
-          <div class="bg-navy-50 rounded-2xl p-8">
-            <h3 class="text-xl font-bold text-navy-900 text-center mb-6">오픈까지 타임라인</h3>
-            <div class="space-y-6">
-              ${[
-                {day:'Day 1~2', task:'상담 & 계약', desc:'무료 상담 후 간편 계약'},
-                {day:'Day 3~4', task:'행정 처리', desc:'승낙서, 보증보험 등 본사 대행'},
-                {day:'Day 5~6', task:'교육 수료', desc:'실전 위주 집중 교육'},
-                {day:'Day 7', task:'오픈!', desc:'영업 시작 + 본사 마케팅 가동'},
-              ].map((s,i) => `
-              <div class="flex gap-4">
-                <div class="flex flex-col items-center">
-                  <div class="w-10 h-10 ${i===3?'gradient-orange':'bg-navy-500'} rounded-full flex items-center justify-center text-white font-bold text-sm">${i+1}</div>
-                  ${i<3?'<div class="w-0.5 h-full bg-gray-200 my-1"></div>':''}
-                </div>
-                <div class="pb-6"><p class="text-sm text-brand-orange font-bold">${s.day}</p><p class="font-bold text-navy-900">${s.task}</p><p class="text-gray-500 text-sm">${s.desc}</p></div>
-              </div>`).join('')}
+        </div>
+
+        <!-- 취급 상품 -->
+        <div class="mb-16">
+          <h3 class="text-2xl font-black text-navy-900 text-center mb-8">다쏜다가 <span class="text-brand-orange">취급하는 상품</span></h3>
+          <div class="grid md:grid-cols-3 gap-6">
+            <div class="card-hover bg-white rounded-2xl p-6 border border-gray-100 text-center">
+              <div class="w-14 h-14 gradient-orange rounded-xl flex items-center justify-center mx-auto mb-4"><i class="fas fa-mobile-alt text-white text-xl"></i></div>
+              <h4 class="font-bold text-navy-900 mb-2">휴대폰</h4>
+              <p class="text-gray-500 text-sm">신규·번이·기변<br>SKT·KT·LG U+·알뜰폰</p>
+            </div>
+            <div class="card-hover bg-white rounded-2xl p-6 border border-gray-100 text-center">
+              <div class="w-14 h-14 bg-blue-500 rounded-xl flex items-center justify-center mx-auto mb-4"><i class="fas fa-wifi text-white text-xl"></i></div>
+              <h4 class="font-bold text-navy-900 mb-2">인터넷/TV</h4>
+              <p class="text-gray-500 text-sm">신규·이전·변경<br>결합 할인 유치</p>
+            </div>
+            <div class="card-hover bg-white rounded-2xl p-6 border border-gray-100 text-center">
+              <div class="w-14 h-14 bg-green-500 rounded-xl flex items-center justify-center mx-auto mb-4"><i class="fas fa-blender text-white text-xl"></i></div>
+              <h4 class="font-bold text-navy-900 mb-2">가전 렌탈</h4>
+              <p class="text-gray-500 text-sm">정수기·공기청정기<br>안마의자 등</p>
             </div>
           </div>
+        </div>
+
+        <!-- 혜택 -->
+        <div class="gradient-navy rounded-2xl p-8 text-center text-white mb-12">
+          <h3 class="text-xl font-bold mb-6">크로스셀링의 <span class="text-brand-orange">4가지 장점</span></h3>
+          <div class="grid md:grid-cols-4 gap-6">
+            <div><i class="fas fa-chart-line text-brand-orange text-2xl mb-3"></i><p class="font-medium text-sm">고객당 수익 3배</p></div>
+            <div><i class="fas fa-expand-arrows-alt text-brand-orange text-2xl mb-3"></i><p class="font-medium text-sm">더 넓은 시장 커버</p></div>
+            <div><i class="fas fa-redo text-brand-orange text-2xl mb-3"></i><p class="font-medium text-sm">반복 구매 유도</p></div>
+            <div><i class="fas fa-balance-scale text-brand-orange text-2xl mb-3"></i><p class="font-medium text-sm">안정적 수입원</p></div>
+          </div>
+        </div>
+
+        <div class="text-center">
+          <a href="/lp14" class="gradient-orange text-white px-8 py-4 rounded-full font-bold inline-flex items-center gap-2 cta-pulse text-lg" onclick="trackCTA('lp15')"><i class="fas fa-paper-plane"></i>수익 극대화 전략 상담 받기</a>
         </div>
       </div>
     </section>`,
@@ -187,78 +222,136 @@ const bofuContent: Record<string, string> = {
   lp16: `
     <section class="gradient-navy relative overflow-hidden py-24 md:py-32">
       <div class="max-w-5xl mx-auto px-4 text-center relative z-10 animate-fade-in">
-        <span class="inline-block bg-yellow-500/20 text-yellow-300 px-4 py-1.5 rounded-full text-sm font-medium mb-6"><i class="fas fa-bolt mr-1"></i>빠른 오픈</span>
-        <h1 class="text-4xl md:text-5xl font-black text-white leading-tight mb-6"><span class="text-brand-orange">7일</span>이면 오픈합니다</h1>
-        <p class="text-gray-300 text-lg max-w-2xl mx-auto">좋은 상권, 먼저 잡는 사람이 임자입니다. 고민하는 사이 기회는 줄어듭니다.</p>
+        <span class="inline-block bg-purple-500/20 text-purple-300 px-4 py-1.5 rounded-full text-sm font-medium mb-6"><i class="fas fa-mobile-alt mr-1"></i>전용 앱</span>
+        <h1 class="text-4xl md:text-5xl font-black text-white leading-tight mb-6">앱 하나로 다 되더라고요<br><span class="text-brand-orange">다쏜다 전용 시스템</span></h1>
+        <p class="text-gray-300 text-lg max-w-2xl mx-auto">실시간 정책 확인, 자동 고객 배정, 매출 관리까지<br>앱 하나로 모든 것을 관리합니다.</p>
       </div>
     </section>
 
     <section class="py-20 bg-white">
-      <div class="max-w-5xl mx-auto px-4 text-center">
-        <div class="grid grid-cols-7 gap-2 md:gap-4 mb-12">
-          ${['상담','계약','승낙서','보증보험','교육','세팅','오픈!'].map((d,i) => `
-          <div class="bg-gray-50 rounded-xl p-3 md:p-4 ${i===6?'bg-brand-orange/10 border-2 border-brand-orange/30':''}">
-            <div class="w-8 h-8 md:w-10 md:h-10 ${i===6?'gradient-orange':'bg-navy-500'} rounded-full flex items-center justify-center mx-auto text-white text-xs md:text-sm font-bold mb-2">${i+1}</div>
-            <p class="text-xs md:text-sm font-medium ${i===6?'text-brand-orange':'text-navy-900'}">${d}</p>
-          </div>`).join('')}
-        </div>
-
-        <div class="bg-red-50 border-2 border-red-200 rounded-2xl p-8 mb-12">
-          <h3 class="text-xl font-black text-red-600 mb-3"><i class="fas fa-map-marker-alt mr-2"></i>인기 지역 마감 임박!</h3>
-          <p class="text-gray-600 mb-6">아래 지역은 현재 신청이 많아 조기 마감될 수 있습니다</p>
-          <div class="flex flex-wrap justify-center gap-3">
-            ${['서울 강남','서울 마포','경기 수원','경기 성남','부산 해운대','대구 수성'].map(area =>
-              `<span class="bg-red-100 text-red-600 px-4 py-2 rounded-full text-sm font-medium">${area}</span>`
-            ).join('')}
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+          <div class="card-hover bg-white rounded-2xl p-8 border border-gray-100">
+            <div class="w-14 h-14 bg-blue-100 rounded-2xl flex items-center justify-center mb-4"><i class="fas fa-file-alt text-blue-500 text-xl"></i></div>
+            <h3 class="font-bold text-navy-900 mb-3">실시간 정책 확인</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">예전엔 본사에 전화해서 정책을 확인했지만, 이제 앱에서 바로 확인 가능. 상담 속도가 크게 빨라집니다.</p>
+          </div>
+          <div class="card-hover bg-white rounded-2xl p-8 border border-gray-100">
+            <div class="w-14 h-14 bg-green-100 rounded-2xl flex items-center justify-center mb-4"><i class="fas fa-user-plus text-green-500 text-xl"></i></div>
+            <h3 class="font-bold text-navy-900 mb-3">자동 고객 배정</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">광고를 통해 들어오는 문의가 앱으로 자동 전달됩니다. 광고 없이도 문의가 들어옵니다.</p>
+          </div>
+          <div class="card-hover bg-white rounded-2xl p-8 border border-gray-100">
+            <div class="w-14 h-14 bg-purple-100 rounded-2xl flex items-center justify-center mb-4"><i class="fas fa-chart-bar text-purple-500 text-xl"></i></div>
+            <h3 class="font-bold text-navy-900 mb-3">매출·정산 관리</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">일별/월별 매출 추이, 상품별 수익 분석을 실시간으로 확인할 수 있습니다.</p>
+          </div>
+          <div class="card-hover bg-white rounded-2xl p-8 border border-gray-100">
+            <div class="w-14 h-14 bg-orange-100 rounded-2xl flex items-center justify-center mb-4"><i class="fas fa-comments text-brand-orange text-xl"></i></div>
+            <h3 class="font-bold text-navy-900 mb-3">본사 실시간 소통</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">궁금한 점은 앱에서 바로 문의. 실시간으로 답변을 받을 수 있습니다.</p>
+          </div>
+          <div class="card-hover bg-white rounded-2xl p-8 border border-gray-100">
+            <div class="w-14 h-14 bg-cyan-100 rounded-2xl flex items-center justify-center mb-4"><i class="fas fa-graduation-cap text-cyan-500 text-xl"></i></div>
+            <h3 class="font-bold text-navy-900 mb-3">교육 콘텐츠</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">신상품 교육, 영업 노하우 등을 앱에서 바로 수강할 수 있습니다.</p>
+          </div>
+          <div class="card-hover bg-white rounded-2xl p-8 border border-gray-100">
+            <div class="w-14 h-14 bg-red-100 rounded-2xl flex items-center justify-center mb-4"><i class="fas fa-globe text-red-500 text-xl"></i></div>
+            <h3 class="font-bold text-navy-900 mb-3">무료 개인 웹사이트</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">본사 IT 시스템이 점주님 전용 웹사이트도 무료로 제공합니다.</p>
           </div>
         </div>
 
-        <a href="/lp14" class="gradient-orange text-white px-10 py-5 rounded-full font-bold inline-flex items-center gap-2 cta-pulse text-xl" onclick="trackCTA('lp16')"><i class="fas fa-paper-plane"></i>지금 바로 상담 신청</a>
+        <!-- Before & After -->
+        <div class="bg-navy-50 rounded-2xl p-8 mb-12">
+          <h3 class="text-xl font-black text-navy-900 text-center mb-8">기존 대리점 vs <span class="text-brand-orange">다쏜다 앱</span></h3>
+          <div class="overflow-x-auto">
+            <table class="w-full text-sm">
+              <thead><tr class="border-b-2 border-gray-200"><th class="py-3 px-4 text-left text-gray-500">항목</th><th class="py-3 px-4 text-center text-gray-400">기존 대리점</th><th class="py-3 px-4 text-center text-brand-orange font-bold">다쏜다</th></tr></thead>
+              <tbody>
+                <tr class="border-b border-gray-100"><td class="py-3 px-4 font-medium">정책 확인</td><td class="py-3 px-4 text-center text-gray-400">본사 전화 문의</td><td class="py-3 px-4 text-center text-brand-orange font-bold">앱에서 즉시 확인</td></tr>
+                <tr class="border-b border-gray-100"><td class="py-3 px-4 font-medium">고객 문의 처리</td><td class="py-3 px-4 text-center text-gray-400">수동 관리</td><td class="py-3 px-4 text-center text-brand-orange font-bold">자동 배정 시스템</td></tr>
+                <tr class="border-b border-gray-100"><td class="py-3 px-4 font-medium">CS 민원</td><td class="py-3 px-4 text-center text-gray-400">직접 처리</td><td class="py-3 px-4 text-center text-brand-orange font-bold">본사 대행</td></tr>
+                <tr><td class="py-3 px-4 font-medium">실적 확인</td><td class="py-3 px-4 text-center text-gray-400">엑셀 수동 관리</td><td class="py-3 px-4 text-center text-brand-orange font-bold">앱 실시간 대시보드</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Testimonial -->
+        <div class="bg-white rounded-xl p-6 border border-gray-100 shadow-sm mb-12 max-w-3xl mx-auto">
+          <p class="text-gray-600 leading-relaxed italic mb-3">"광고 없이도 앱으로 문의가 들어와서 3개월째 매출이 지속적으로 상승하고 있습니다. 정책도 바로바로 확인되니까 상담 속도가 훨씬 빨라졌어요."</p>
+          <p class="text-navy-900 font-bold text-sm text-right">- 실제 다쏜다 점주님</p>
+        </div>
+
+        <div class="text-center">
+          <a href="/lp14" class="gradient-orange text-white px-8 py-4 rounded-full font-bold inline-flex items-center gap-2 cta-pulse text-lg" onclick="trackCTA('lp16')"><i class="fas fa-paper-plane"></i>다쏜다 시스템 체험 상담</a>
+        </div>
       </div>
     </section>`,
 
   lp17: `
     <section class="gradient-navy relative overflow-hidden py-24 md:py-32">
       <div class="max-w-5xl mx-auto px-4 text-center relative z-10 animate-fade-in">
-        <span class="inline-block bg-green-500/20 text-green-300 px-4 py-1.5 rounded-full text-sm font-medium mb-6"><i class="fas fa-won-sign mr-1"></i>창업 비용</span>
-        <h1 class="text-4xl md:text-5xl font-black text-white leading-tight mb-6"><span class="text-brand-orange">199만원</span>이면 해볼 만하다<br>빠른 결정의 힘</h1>
-        <p class="text-gray-300 text-lg max-w-2xl mx-auto">다른 창업 대비 압도적으로 낮은 진입 비용. 리스크 없이 시작하세요.</p>
+        <span class="inline-block bg-green-500/20 text-green-300 px-4 py-1.5 rounded-full text-sm font-medium mb-6"><i class="fas fa-chart-line mr-1"></i>성장 스토리</span>
+        <h1 class="text-4xl md:text-5xl font-black text-white leading-tight mb-6"><span class="text-brand-orange">200호점</span> 돌파!<br>멈추지 않는 다쏜다의 성장</h1>
+        <p class="text-gray-300 text-lg max-w-2xl mx-auto">2025년 8월 첫 점주님 등록 이후, 빠르게 200호점을 돌파했습니다.</p>
       </div>
     </section>
 
     <section class="py-20 bg-white">
-      <div class="max-w-5xl mx-auto px-4">
+      <div class="max-w-6xl mx-auto px-4">
+        <!-- 핵심 수치 -->
         <div class="grid md:grid-cols-3 gap-8 mb-16">
-          <div class="card-hover bg-gray-50 rounded-2xl p-8 text-center border border-gray-200">
-            <h4 class="text-gray-400 font-bold mb-2">일반 프랜차이즈</h4>
-            <p class="text-3xl font-black text-gray-400 line-through">3,000만원~</p>
-            <p class="text-gray-400 text-sm mt-2">인테리어+보증금+재고</p>
-          </div>
-          <div class="card-hover bg-brand-orange/5 rounded-2xl p-8 text-center border-2 border-brand-orange relative">
-            <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-brand-orange text-white px-4 py-1 rounded-full text-xs font-bold">추천</div>
-            <h4 class="text-brand-orange font-bold mb-2">다쏜다 창업</h4>
-            <p class="text-4xl font-black text-brand-orange">199만원</p>
-            <p class="text-navy-900 text-sm mt-2 font-medium">올인원 패키지</p>
+          <div class="card-hover bg-brand-orange/5 rounded-2xl p-8 text-center border-2 border-brand-orange/20">
+            <p class="text-5xl font-black text-brand-orange mb-2">200+</p>
+            <h3 class="font-bold text-navy-900 mb-1">현재 가맹점</h3>
+            <p class="text-gray-500 text-sm">전국 운영 매장</p>
           </div>
           <div class="card-hover bg-gray-50 rounded-2xl p-8 text-center border border-gray-200">
-            <h4 class="text-gray-400 font-bold mb-2">일반 통신 대리점</h4>
-            <p class="text-3xl font-black text-gray-400 line-through">1,000만원~</p>
-            <p class="text-gray-400 text-sm mt-2">보증금+시설비</p>
+            <p class="text-5xl font-black text-navy-500 mb-2">70+</p>
+            <h3 class="font-bold text-navy-900 mb-1">오픈 준비 중</h3>
+            <p class="text-gray-500 text-sm">예비 점주님</p>
+          </div>
+          <div class="card-hover bg-gray-50 rounded-2xl p-8 text-center border border-gray-200">
+            <p class="text-5xl font-black text-navy-500 mb-2">10x</p>
+            <h3 class="font-bold text-navy-900 mb-1">성장 속도</h3>
+            <p class="text-gray-500 text-sm">일반 프랜차이즈 대비</p>
           </div>
         </div>
 
-        <div class="bg-navy-50 rounded-2xl p-8 mb-12">
-          <h3 class="text-xl font-black text-navy-900 text-center mb-6">199만원에 포함된 것</h3>
-          <div class="grid md:grid-cols-2 gap-4 max-w-3xl mx-auto">
-            ${['통신사 승낙서 발급 대행','보증보험 가입 지원','전용 앱 (고객/매출관리)','본사 교육 프로그램','마케팅 지원 (100% 본사 부담)','전담 매니저 배정','초기 영업 도구 제공','지속적인 신상품 교육'].map(item =>
-              `<div class="flex items-center gap-3 bg-white rounded-lg p-3"><i class="fas fa-check-circle text-green-500"></i><span class="text-sm font-medium text-navy-900">${item}</span></div>`
-            ).join('')}
+        <!-- Growth Timeline -->
+        <div class="mb-16">
+          <h2 class="text-3xl font-black text-navy-900 text-center mb-12">다쏜다 <span class="text-brand-orange">성장 연혁</span></h2>
+          <div class="max-w-3xl mx-auto space-y-8">
+            <div class="flex gap-6 items-start">
+              <div class="flex flex-col items-center"><div class="w-12 h-12 bg-navy-500 rounded-full flex items-center justify-center text-white text-sm font-bold">시작</div><div class="w-0.5 h-16 bg-gray-200"></div></div>
+              <div class="pb-4"><span class="text-sm text-brand-orange font-bold">2025년 8월</span><h4 class="text-lg font-bold text-navy-900 mt-1">다쏜다 첫 점주님 등록</h4><p class="text-gray-500 text-sm">본사 지원형 통신 창업 모델 론칭</p></div>
+            </div>
+            <div class="flex gap-6 items-start">
+              <div class="flex flex-col items-center"><div class="w-12 h-12 bg-navy-500 rounded-full flex items-center justify-center text-white text-sm font-bold">100</div><div class="w-0.5 h-16 bg-gray-200"></div></div>
+              <div class="pb-4"><span class="text-sm text-brand-orange font-bold">2025년 10월</span><h4 class="text-lg font-bold text-navy-900 mt-1">100호점 돌파</h4><p class="text-gray-500 text-sm">무점포·비대면 창업 모델 인기 급상승</p></div>
+            </div>
+            <div class="flex gap-6 items-start">
+              <div class="flex flex-col items-center"><div class="w-12 h-12 gradient-orange rounded-full flex items-center justify-center text-white text-sm font-bold">200</div></div>
+              <div class="pb-4"><span class="text-sm text-brand-orange font-bold">2025년 12월</span><h4 class="text-lg font-bold text-navy-900 mt-1">200호점 돌파!</h4><p class="text-gray-500 text-sm">전국 주요 상권 커버, 지속 성장 중</p></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 비교 -->
+        <div class="bg-navy-50 rounded-2xl p-8 text-center mb-12">
+          <h3 class="text-xl font-black text-navy-900 mb-4">일반 프랜차이즈 vs 다쏜다</h3>
+          <div class="grid md:grid-cols-2 gap-6 max-w-2xl mx-auto">
+            <div class="bg-white rounded-xl p-6"><p class="text-gray-400 text-sm mb-2">일반 프랜차이즈</p><p class="text-2xl font-black text-gray-400">100호점 = 2~3년</p></div>
+            <div class="bg-brand-orange/10 rounded-xl p-6 border-2 border-brand-orange/20"><p class="text-brand-orange text-sm mb-2">다쏜다</p><p class="text-2xl font-black text-brand-orange">200호점 = 4개월</p></div>
           </div>
         </div>
 
         <div class="text-center">
-          <p class="text-gray-500 mb-6 text-lg">고민하는 동안 좋은 상권은 사라집니다</p>
-          <a href="/lp14" class="gradient-orange text-white px-10 py-5 rounded-full font-bold inline-flex items-center gap-2 cta-pulse text-xl" onclick="trackCTA('lp17')"><i class="fas fa-paper-plane"></i>199만원으로 시작하기</a>
+          <p class="text-gray-500 mb-4">이 성장세에 함께 하시겠습니까?</p>
+          <a href="/lp14" class="gradient-orange text-white px-8 py-4 rounded-full font-bold inline-flex items-center gap-2 cta-pulse text-lg" onclick="trackCTA('lp17')"><i class="fas fa-paper-plane"></i>나도 다쏜다 가족 되기</a>
         </div>
       </div>
     </section>`,
