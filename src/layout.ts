@@ -11,7 +11,7 @@ export const BRAND = {
   gray: '#64748B',
   success: '#10B981',
   white: '#FFFFFF',
-  phone: '1800-0000',
+  phone: '1688-2533',
   kakao: 'dasonda_startup',
 }
 
