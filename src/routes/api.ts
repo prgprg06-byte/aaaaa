@@ -149,10 +149,10 @@ apiRoutes.get('/stats', async (c) => {
       'SELECT page_slug, COUNT(*) as views, SUM(cta_clicked) as clicks FROM page_views GROUP BY page_slug ORDER BY views DESC LIMIT 20'
     ).all()
     const recentLeads = await c.env.DB.prepare(
-      'SELECT * FROM leads ORDER BY created_at DESC LIMIT 20'
+      'SELECT * FROM leads ORDER BY created_at DESC LIMIT 200'
     ).all()
     const recentConsultations = await c.env.DB.prepare(
-      'SELECT * FROM consultations ORDER BY created_at DESC LIMIT 20'
+      'SELECT * FROM consultations ORDER BY created_at DESC LIMIT 200'
     ).all()
     const dailyLeads = await c.env.DB.prepare(
       "SELECT DATE(created_at) as date, COUNT(*) as count FROM leads WHERE created_at >= datetime('now', '-30 days') GROUP BY DATE(created_at) ORDER BY date"
